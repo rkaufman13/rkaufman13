@@ -8,5 +8,5 @@
 - [My Favorite Side Project Was Broken In Safari For Years And Nobody Noticed](https://readwriterachel.com/things-i-learned/2026/10/15/noodle-broken.html)
 <!-- blog end -->
 
-<sub>Last updated on <!-- last_updated start -->2026-12-14<!-- last_updated end --></sub>
+<sub>Last updated on <!-- last_updated start -->2026-12-15<!-- last_updated end --></sub>
 <a href="https://doteki.org"><img src="https://img.shields.io/badge/powered_by-d%C5%8Dteki-0?style=flat-square&labelColor=202b2d&color=5E936C" align="right" alt="Powered by dōteki"></a>
